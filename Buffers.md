@@ -33,7 +33,7 @@ Another cool feature of buffers is that they can be used to write or read files,
 ```cpp
 myBuffer.readFile("database.db"); // Now myBuffer has all the data from "database.db", we can deserialize now
 // ...
-myBuffer.writeFile("database.db"); // We write the contents of the buffer to "database.db". NOTE: If the file exists, it overwrites it
+myBuffer.writeFile("database.db"); // We write the contents of the buffer to "database.db". NOTE: If the file exists, it will be overwritten
 ```
 One last useful thing about buffers is that they can free unused space. This is incredibly useful if we want to serialize a big database, because we can create a buffer with 4 or 5 megabytes of memory and then free all the unused space like so:
 ```cpp
