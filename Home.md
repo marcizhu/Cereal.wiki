@@ -2,14 +2,23 @@
 
 ## Resources
 - [Introduction](#introduction)
-- API Reference
+- [API Reference](#api-reference)
 - [Download and install](#download-and-install)
 - [Supported environments](#supported-environments)
 
 ## Introduction
-**Cereal** allows you to read and write serialized data from  both memory and files, so you can store anything your program needs into a single file.
-
+**Cereal** allows you to read and write serialized data from  both memory and files, so you can store anything your program needs into a single file.  
 The main purpose of this library was to be used in games to store player data and make multiplayer support much easier, but it can be used for any pupose.
+
+## API Reference
+Cereal is made up of small clases that work toghether. The classes you will find inside the library are the following:
+- **Field**: A field is the simplest serialized data object. It has a name, and stores a single data type. The valid data types are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`, `std::string`
+- **Array**: An array also has a name, but it can store up to 65536 items in it. The data types it can store are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`
+- **Object**: An object is a bit more advanced. It has a name, and can store up to 65536 fields plus 65536 arrays.
+- **Database**: A database is a collection of objects. It can store up to 65536 objects, but keep in mind that the **maximum size of a database is 4 gigabytes**.
+- **Header**: Headers are completely optional. Headers allow to store up to 255 databases in a single file or memory block, so if you need more than a single database, this is definitely a solution to that.
+- **Buffer**: Buffers don't store data. Instead, they can be used as a temporary storage while serializing or deserializing data. Also they are able of reading or writing to files.
+- **Reader/Writer**: Those classes are used internally by the code. They allow to serialize and deserialize basic data types. You don't need to use them, but you definitely can.
 
 ## Download and install
 To use the library, download this repository and add the header files inside `Cereal/Cereal` to your project. You should have the following ítems:
@@ -27,4 +36,4 @@ To use the library, download this repository and add the header files inside `Ce
 Once all those files are linked to your project, now you only have to include `Cereal.h` and start using it! All the clases are inside the namespace `Cereal`, so you might consider adding a `using namespace Cereal;` on the top of your code.
 
 ## Supported environments
-The library was entirely made in Microsoft Visual Studio 2015 Community Edition, but it should work in any other environment, as it only uses staandard C++ code. If you have tested it in other environments, please edit this page.
+The library was entirely made in Microsoft Visual Studio 2015 Community Edition, but it should work in any other environment, as it only uses standard C++ code. If you have tested it in other environments, please edit this page.
