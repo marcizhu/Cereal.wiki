@@ -12,7 +12,7 @@ The main purpose of this library was to be used in games to store player data an
 
 ## API Reference
 Cereal is made up of small clases that work toghether. The classes you will find inside the library are the following:
-- [Field](/fields): A field is the simplest serialized data object. It has a name, and stores a single data type. The valid data types are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`, `std::string`
+- [Field](wiki/Fields): A field is the simplest serialized data object. It has a name, and stores a single data type. The valid data types are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`, `std::string`
 - **Array**: An array also has a name, but it can store up to 65536 items in it. The data types it can store are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`
 - **Object**: An object is a bit more advanced. It has a name, and can store up to 65536 fields plus 65536 arrays.
 - **Database**: A database is a collection of objects. It can store up to 65536 objects, but keep in mind that the **maximum size of a database is 4 gigabytes**.
