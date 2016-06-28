@@ -5,6 +5,7 @@
 - [API Reference](#api-reference)
 - [Download and install](#download-and-install)
 - [Supported environments](#supported-environments)
+- [Known issues](#known-issues)
 
 ## Introduction
 **Cereal** allows you to read and write serialized data from  both memory and files, so you can store anything your program needs into a single file.  
