@@ -17,7 +17,7 @@ Cereal is made up of small clases that work toghether. The classes you will find
 - **Array**: An array also has a name, but it can store up to 65536 items in it. The data types it can store are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`
 - **Object**: An object is a bit more advanced. It has a name, and can store up to 65536 fields plus 65536 arrays.
 - **Database**: A database is a collection of objects. It can store up to 65536 objects, but keep in mind that the **maximum size of a database is 4 gigabytes**.
-- **Header**: Headers are completely optional. Headers allow to store up to 255 databases in a single file or memory block, so if you need more than a single database, this is definitely a solution to that.
+- [Header](wiki/Headers): Headers are completely optional. Headers allow to store up to 255 databases in a single file or memory block, so if you need more than a single database, this is definitely a solution to that.
 - [Buffer](wiki/Buffers): Buffers don't store data. Instead, they can be used as a temporary storage while serializing or deserializing data. Also they are able of reading or writing to files.
 - **Reader/Writer**: Those classes are used internally by the code. They allow to serialize and deserialize basic data types. You don't need to use them, but you definitely can.
 
