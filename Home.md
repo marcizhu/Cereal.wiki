@@ -22,7 +22,7 @@ Cereal is made up of small clases that work toghether. The classes you will find
 - **Reader/Writer**: Those classes are used internally by the code. They allow to serialize and deserialize basic data types. You don't need to use them, but you definitely can.
 
 ## Download and install
-To use the library, download this repository and add the header files inside `Cereal/Cereal` to your project. You should have the following ítems:
+To use the library, download this repository and add the header files inside `Cereal/Cereal` to your project. You should have the following items:
 - `Cereal.h`
 - `src/Array.h`
 - `src/Buffer.h`
