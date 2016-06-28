@@ -22,7 +22,7 @@ Buffers also have some other pretty cool features. For example, we can check if 
 ```cpp
 if(myBuffer.hasSpace(32))
 {
-    // The buffer has 32 or more free bytes, we can write without a problema
+    // The buffer has 32 or more free bytes, we can write without a problem
 }
 else
 {
@@ -35,7 +35,7 @@ myBuffer.readFile("database.db"); // Now myBuffer has all the data from "databas
 // ...
 myBuffer.writeFile("database.db"); // We write the contents of the buffer to "database.db". NOTE: If the file exists, it will be overwritten
 ```
-One last useful thing about buffers is that they can free unused space. This is incredibly useful if we want to serialize a big database, because we can create a buffer with 4 or 5 megabytes of memory and then free all the unused space like so:
+One last useful thing about buffers is that they can free unused space. This is incredibly useful if we want to serialize a big database, because we can create a buffer with 4 or 5 megabytes of memory and then free all the unused space:
 ```cpp
 myBuffer.shrink();
 ```
