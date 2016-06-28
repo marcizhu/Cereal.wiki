@@ -16,7 +16,9 @@ Instead, if you need to deserialize the contents of a field, you will have to re
 Cereal::Field* myField = new Cereal::Field; // We create an empty field because we will overwrite it anyway
 myField->read(buffer); // Now the field is full of data
 char deserializedData = myField->getValue<char>(); // We store the contents of the field
-```
+```  
+
+For more information on how to use fields with objects, check out the objects page.
 
 ## Sample code
 ```cpp
@@ -50,5 +52,4 @@ int main()
 
     return 0;
 }
-
 ```
