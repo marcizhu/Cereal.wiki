@@ -1,4 +1,4 @@
-Objects are the main component of databases. An object can store up to 65536 [fields](wiki/Fields) and 65536 arrays.
+Objects are the main component of databases. An object can store up to 65536 [[fields|Fields]] and 65536 arrays.
 
 ## Using objects
 Objects can be found inside `src/Object.h`. However, you should include `Cereal.h`, as it also includes all the other files from the library.
