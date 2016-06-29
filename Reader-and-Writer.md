@@ -1,4 +1,4 @@
-This two classes are **helper classes**, meaning that they where created to be used internally. Does that mean that you can't use them in your program? No, of course you can! Just keep in mind that both classes are considered **obsolete**, so they might be removed in the near future.
+This two classes are **helper classes**, meaning that they were created to be used internally. Does that mean that you can't use them in your program? No, of course you can! Just keep in mind that both classes are considered **obsolete**, so they might be removed in the near future.
 
 ## Reader
 The Reader class allows you to deserialize C++ data types, so if you want to deserialize an `int` from a pointer, you can just do:
