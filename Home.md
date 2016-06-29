@@ -7,7 +7,7 @@
 - [Supported environments](#supported-environments)
 - [Known issues](#known-issues)
 - [[Contributing to Cereal|How to contribute to Cereal]]
-- [[Examples|Examples]]
+- [[Other resources (examples, tools, code snippets...)|Other resources]]
 
 ## Introduction
 **Cereal** allows you to read and write serialized data from  both memory and files, so you can store anything your program needs into a single file.  
