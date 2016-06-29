@@ -1,1 +1,0 @@
-<p align="center">Copyright (C) 2016 The Cereal Team</p>
