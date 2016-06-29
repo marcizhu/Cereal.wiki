@@ -2,6 +2,13 @@ In this page you can find different resources, like source code, snippets that w
 
 If you have any other example or more snippets, please add them here.
 
+## Page contents
+- [Examples](#examples)
+	- [Sandbox.cpp](#sandboxcpp)
+- [Useful snippets](#useful-snippets)
+	- [Memory dump](#memory-dump)
+- [Tools](#tools)
+
 ## Examples
 ### [Sandbox.cpp](https://github.com/marcizhu/Cereal/blob/master/Sandbox/Sandbox.cpp)
 The following code is what we used to test and develop the library. The full source code can be found [here](https://github.com/marcizhu/Cereal/blob/master/Sandbox/Sandbox.cpp)
