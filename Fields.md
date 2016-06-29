@@ -7,7 +7,7 @@ Now, type the following in your code:
 ```cpp
 Cereal::Field* myField = new Cereal::Field("Field name", 'A');
 ```
-That will create a field with the name `"Field name"` and will store the character `A`. Now, you can use the function `Field::write(Buffer& buffer)` to serialize its contents to a buffer:
+That will create a field with the name `"Field name"` and will store the character `A`. Now, you can use the function `Field::write(Buffer& buffer)` to serialize its contents to a [[buffer|Buffers]]:
 ```cpp
 myField->write(buffer); // Write the contents of a field to the buffer
 ```
@@ -18,7 +18,7 @@ myField->read(buffer); // Now the field is full of data
 char deserializedData = myField->getValue<char>(); // We store the contents of the field
 ```  
 
-For more information on how to use fields with objects, check out [[objects|Objects]].
+For more information about how to use fields with objects, check out [[objects|Objects]].
 
 ## Sample code
 ```cpp
