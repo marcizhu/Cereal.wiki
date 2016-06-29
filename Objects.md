@@ -1,13 +1,13 @@
-Objects are the main component of databases. An object can store up to 65536 [[fields|Fields]] and 65536 [[arrays|Arrays]].
+Objects are the main component of [[databases|Databases]]. An object can store up to 65536 [[fields|Fields]] and 65536 [[arrays|Arrays]].
 
 ## Using objects
-Objects can be found inside `src/Object.h`. However, you should include `Cereal.h`, as it also includes all the other files from the library.
+**Objects** can be found inside `src/Object.h`. However, you should include `Cereal.h`, as it also includes all the other files from the library.
 
 Lets begin creating an object:
 ```cpp
 Cereal::Object* myObject = new Cereal::Object("Object name");
 ```
-Now, our object has the name "Object name" and is ready to store fields and arrays:
+Now, our object has the name _"Object name"_ and is ready to store fields and arrays:
 ```cpp
 short arrayValues[] = { 32, 18, 21, 30 };
 
