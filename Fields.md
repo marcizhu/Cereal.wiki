@@ -18,7 +18,7 @@ myField->read(buffer); // Now the field is full of data
 char deserializedData = myField->getValue<char>(); // We store the contents of the field
 ```  
 
-For more information on how to use fields with objects, check out [objects](wiki/Objects)
+For more information on how to use fields with objects, check out [[objects|Objects]].
 
 ## Sample code
 ```cpp
