@@ -34,7 +34,7 @@ int main()
 
     // Reading a field
     Cereal::Field* otherField = new Cereal::Field; // Create another field
-    buffer.setOffset(0); // Move the buffer back to the begining
+    buffer.setOffset(0); // Move the buffer back to the beginning
     otherField->read(buffer); // Read the field from the buffer
     char data = otherField->getValue<char>(); // Now data should be equal to 'A'
 
