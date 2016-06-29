@@ -18,7 +18,7 @@ myField->read(buffer); // Now the field is full of data
 char deserializedData = myField->getValue<char>(); // We store the contents of the field
 ```  
 
-For more information on how to use fields with objects, check out the objects page.
+For more information on how to use fields with objects, check out [objects](wiki/Objects).
 
 ## Sample code
 ```cpp
@@ -38,15 +38,7 @@ int main()
     otherField->read(buffer); // Read the field from the buffer
     char data = otherField->getValue<char>(); // Now data should be equal to 'A'
 
-    // Adding a field to an object
-    Cereal::Object* obj = new Cereal::Object("Object name");
-    obj->add(myField);
-
-    // Getting a field from an object
-    Cereal::Field* field = obj->getField("Field name");
-
     // Free dynamic memory
-    delete obj;
     delete myField;
     delete otherField;
 
