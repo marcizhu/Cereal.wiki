@@ -1,4 +1,4 @@
-Headers are completely optional, but are a good solution if you need to store more than one database per file.
+Headers are completely optional, but are a good solution if you need to store more than one [[database|Databases]] per file.
 
 Headers don't have a name, they just store the databases (up to 255 of them).
 
@@ -11,7 +11,7 @@ Now, to add databases to the header, use the function `Header::add(Database* dat
 ```cpp
 header->add(database);
 ```
-To write the header and all its databases to a buffer, just call `Header::write(Buffer& buffer)`, like so:
+To write the header and all its databases to a [[buffer|Buffers]], just call `Header::write(Buffer& buffer)`, like so:
 ```cpp
 header->write(myBuffer);
 ```
