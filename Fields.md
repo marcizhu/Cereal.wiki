@@ -26,7 +26,7 @@ For more information on how to use fields with objects, check out the objects pa
 
 int main()
 {
-    Cereal::Buffer* buffer(1024); // Create a buffer with 1024 bytes
+    Cereal::Buffer buffer(1024); // Create a buffer with 1024 bytes
     Cereal::Field* myField = new Cereal::Field("Field name", 'A');
 
     // Writing a field
