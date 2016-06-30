@@ -1,0 +1,1 @@
+<p align="center">[[Home|Home]] | [[About|About]] | [[The Project|About#the-project]] | [[Setup Guide|Setup guide]] | [[Technical Docs|Technical Docs]] | Copyright © 2016 The Cereal Team</p>
