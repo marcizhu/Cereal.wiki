@@ -3,6 +3,7 @@
 - [[About|About]]
 - [[The Project|About#the-project]]
 - [[Technical Docs|Technical Docs]]
+- [[Contributing to Cereal|How to contribute to Cereal]]
 - [[Resources|Home#resources]]
     - [[Setup guide|Setup guide]]
     - [[Using the library|Using the library]]
@@ -18,4 +19,3 @@
     - [[Databases|Databases]]
     - [[Headers|Headers]]
     - [[Reader/Writer classes|Reader and Writer]]
-- [[Contributing to Cereal|How to contribute to Cereal]]
