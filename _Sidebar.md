@@ -1,7 +1,6 @@
 ##### Pages
 - [[Home|Home]]
-- [[About|About]]
-- [[The Project|About#the-project]]
+- [[About Cereal|About Cereal]]
 - [[Technical Docs|Technical Docs]]
 - [[Contributing to Cereal|How to contribute to Cereal]]
 - [[Resources|Home#resources]]
