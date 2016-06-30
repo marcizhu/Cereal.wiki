@@ -1,11 +1,11 @@
 **Cereal** (pronounced *Serial*) is a serialization library written by [raresica1234](https://github.com/raresica1234) and [marcizhu](https://github.com/marcizhu). The library is based on [TheCherno](https://github.com/TheCherno)'s [serialization library](https://github.com/TheCherno/JavaSerialization) for Java. The library is really simple and fully customizable to fit all your needs.
 
 ## Resources
-- [Introduction](#introduction)
-- [API Reference](#api-reference)
-- [Download and install](#download-and-install)
-- [Supported environments](#supported-environments)
-- [Known issues](#known-issues)
+- [[Introduction|Home#introduction]]
+- [[API Reference|Home#api-reference]]
+- [[Download and install|Home#download-and-install]]
+- [[Supported environments|Home#supported-environments]]
+- [[Known issues|Home#known-issues]]
 - [[Contributing to Cereal|How to contribute to Cereal]]
 - [[Other resources (examples, tools, code snippets...)|Other resources]]
 
