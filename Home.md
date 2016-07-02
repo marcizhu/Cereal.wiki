@@ -41,5 +41,9 @@ Once all those files are linked to your project, now you only have to include `C
 ## Supported environments
 The library was entirely made in [Microsoft Visual Studio 2015 Community Edition](https://www.visualstudio.com/products/visual-studio-community-vs), but it should work in any other environment, as it only uses standard C++ code. If you have tested it in other environments, please edit this page.
 
+Environment | Supported? | Notes
+:---        |    :---:   | :---:
+Microsoft Visual Studio 2015 Community Edition | Yes | -
+
 ## Known issues
 As far as we know, there isn't any issues with the library. If you discover a bug, please open an issue [here](https://github.com/marcizhu/Cereal/issues) and we will fix it as soon as possible. 
