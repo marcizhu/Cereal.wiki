@@ -18,7 +18,7 @@ Cereal is made up of small clases that work toghether. The classes you will find
 - [[Field|Fields]]: A field is the simplest serialized data object. It has a name, and stores a single data type. The valid data types are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`, `std::string`
 - [[Array|Arrays]]: An array also has a name, but it can store up to 65536 items in it. The data types it can store are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`
 - [[Object|Objects]]: An object is a bit more advanced. It has a name, and can store up to 65536 fields plus 65536 arrays.
-- [[Database|Databases]]: A database is a collection of objects. It can store up to 65536 objects, but keep in mind that the **maximum size of a database is 4 gigabytes**.
+- [[Database|Databases]]: A database is a collection of objects. It can store up to 65536 objects, but keep in mind that the **maximum size of a database is 4 gigabytes**, and [[here's why|Technical Docs#databases]].
 - [[Header|Headers]]: Headers are completely optional. Headers allow to store up to 255 databases in a single file or memory block, so if you need more than a single database, this is definitely a solution to that.
 - [[Buffer|Buffers]]: Buffers don't store data. Instead, they can be used as a temporary storage while serializing or deserializing data. Also they are able of reading or writing to files.
 - [[Reader/Writer|Reader and Writer]]: Those classes are used internally by the code. They allow to serialize and deserialize basic data types. You don't have to use them, but you definitely can.
