@@ -11,4 +11,15 @@ The Writer class allow you to serialize C++ data types, so if you want to write 
 ```cpp
 offset = Cereal::Writer::writeBytes<float>(pointer, offset, 7.2f);
 ```
-As you can see, the `writeBytes` function returns the new offset (in this case, 4 bytes ahead), so you can use that in a for or while loop to serialize a lot of data.
+As you can see, the `writeBytes` function returns the new offset (in this case, 4 bytes ahead), so you can use that in a for or while loop to serialize a lot of data:
+```cpp
+void writeData(void* mem, short* data, int count)
+{
+    int pointer = 0;
+
+    for(int i = 0; i < count; i++)
+    {
+        pointer = Cereal::Writer::writeBytes<short>(mem, pointer, data[i]);
+    }
+}
+```
