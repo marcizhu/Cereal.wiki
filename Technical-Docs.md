@@ -12,6 +12,10 @@ The serialization format used by Cereal is really simple: All the data types are
 
 `std::string` are stored a bit different: first, a `short` (2 bytes) is stored in front of it that tells us how many characters does the string have. And then, all the characters are stored as single-byte ASCII characters, one after the other. So the string `Database` would be encoded as `0x00 0x08 0x44 0x61 0x74 0x61 0x62 0x61 0x73 0x65` (8 characters, `D`, `a`, `t`, `a`, `b`, `a`, `s`, `e`).
 
+In Cereal, headers contain databases, databases contain objects, and objects contain fields and array. This is important in order to organize our databases.
+
+In the same way, headers delete databases when deleted, databases delete objects, and finally objects delete fields and arrays, so if we want to free memory, we just need to `delete header;` to delete everything if we are using headers or `delete database;` if we are only using a database without any header.
+
 Once we know that we can move into our serialization units:
 
 ## Fields
