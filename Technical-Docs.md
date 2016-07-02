@@ -19,23 +19,23 @@ In the same way, headers delete databases when deleted, databases delete objects
 Once we know that we can move into our serialization units:
 
 ## Fields
-Fields have a byte that identifies them as a field (value `0x09`). Next, we can find a `short` indicating the length of the name, followed by the ASCII name.  
+[[Fields|Fields]] have a byte that identifies them as a field (value `0x09`). Next, we can find a `short` indicating the length of the name, followed by the ASCII name.  
 Finally, we find another byte indicating the data type and the data (from 1 to 8 bytes long, depending on the data type).
 
 ## Arrays
-Arrays also have a byte that identifies them as an array (value `0x0A`) because of compatibility with fields and objects. After that, we find a `short` that indicates the length of the name, and an array of bytes with the name.  
+[[Arrays|Arrays]] also have a byte that identifies them as an array (value `0x0A`) because of compatibility with fields and objects. After that, we find a `short` that indicates the length of the name, and an array of bytes with the name.  
 As usual, now we can find the byte indicating the data type of the array followed by four bytes indicating the item count of the array. After that we can see all the raw bytes of the array.
 
 Use `sizeof(data type) * count` to figure out the amount of bytes an array uses.
 
 ## Objects
-Again, objects start with a byte that identifies them as an object (value `0x0B`). Next, we find an string representing the name of the object, followed by a `short` with the field count of the object. After the field count we can find the fields, one after the other, containing what has been described above. Finally, we find another `short` (the array count) and the arrays.
+Again, [[objects|Objects]] start with a byte that identifies them as an object (value `0x0B`). Next, we find an string representing the name of the object, followed by a `short` with the field count of the object. After the field count we can find the fields, one after the other, containing what has been described above. Finally, we find another `short` (the array count) and the arrays.
 
 ## Databases
-Databases start with a `short` (two bytes) describing the version. The current version is 1.0, so it is represented as `0x0100`.  
+[[Databases|Databases]] start with a `short` (two bytes) describing the version. The current version is 1.0, so it is represented as `0x0100`.  
 Next, we can see the string containing the name of the database, followed by four bytes with the size of the database..  Here's why a database **cannot be larger that four gigabytes**, because the four bytes can only represent up to 4 Gb.  
 Finally, we can see object count as a `short` and all the objects as described above.
 
 ## Headers
-Headers start with a *magic value*, that is a value used to check if it is a header or not. It may be changed in future releases.  
+[[Headers|Headers]] start with a *magic value*, that is a value used to check if it is a header or not. It may be changed in future releases.  
 After the `short` `0x524D` (the *magic value*), we find a the database count as a `byte`, so a header can store up to 255 databases. Next, we can find an array of `unsigned int`s with the offsets where the databases start, and finally we can see the databases just as described above.
