@@ -1,4 +1,12 @@
-## The Cereal format
+## Page contents
+- [[The Cereal serialization format|Technical Docs#the-cereal-serialization-format]]
+    - [[Fields|Technical Docs#fields]]
+    - [[Arrays|Technical Docs#arrays]]
+    - [[Objects|Technical Docs#objects]]
+    - [[Databases|Technical Docs#databases]]
+    - [[Headers|Technical Docs#headers]]
+
+## The Cereal serialization format
 
 The serialization format used by Cereal is really simple: All the data types are stored in Big Endian as raw data (except for `std::string`) with a byte in front that tells us what data type it is.
 
