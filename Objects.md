@@ -14,8 +14,8 @@ short arrayValues[] = { 32, 18, 21, 30 };
 Cereal::Array* myArray = new Cereal::Array("Array name", arrayValues, 4); // We create an array with 4 values
 Cereal::Field* myField = new Cereal::Field("Field name", 3.141592f); // We store pi inside that field
 
-myObject->add(myArray); // Add the array to the object
-myObject->add(myField); // Add the field to the object
+myObject->addArray(myArray); // Add the array to the object
+myObject->addField(myField); // Add the field to the object
 ```
 Once our object has all the fields and all the arrays we need inside it, we can call `Object::write(Buffer& buffer)` to serialize it:
 ```cpp
@@ -45,8 +45,8 @@ int main()
     Cereal::Object* myObject("Test object"); // Create an object
 
     // Adding fields and arrays to objects
-    myObject->add(new Cereal::Field("Test field", 42)); // Create a field and add it to the object
-    myObject->add(new Cereal::Array("Test array", arrayData, 4)); // Create an array and add it to the object
+    myObject->addField(new Cereal::Field("Test field", 42)); // Create a field and add it to the object
+    myObject->addArray(new Cereal::Array("Test array", arrayData, 4)); // Create an array and add it to the object
 
     // Writing objects
     myObject->write(buffer);
