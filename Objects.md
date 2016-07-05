@@ -42,7 +42,7 @@ int main()
 
     int arrayData[] = { 10, 20, 30, 40 }; // Create an array
 
-    Cereal::Object* myObject("Test object"); // Create an object
+    Cereal::Object* myObject = new Cereal::Object("Test object"); // Create an object
 
     // Adding fields and arrays to objects
     myObject->addField(new Cereal::Field("Test field", 42)); // Create a field and add it to the object
