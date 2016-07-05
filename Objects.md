@@ -57,8 +57,8 @@ int main()
     otherObject->read(buffer); // Read the buffer
 
     // Getting a field and an array from an object
-    Cereal::Field* field = otherField->getField("Test field"); // Get the field
-    Cereal::Array* array = otherField->getArray("Test array"); // Get the array
+    Cereal::Field* field = otherObject->getField("Test field"); // Get the field
+    Cereal::Array* array = otherObject->getArray("Test array"); // Get the array
 
     // Free dynamic memory
     delete myObject; // Objects will automatically delete all the fields and arrays they contain
