@@ -2,7 +2,7 @@ Arrays are used to store C++ arrays. The supported data types are: `bool`, `char
 Arrays are really useful to store coordinates, vectors, vertices...
 
 ## Using arrays
-Arrays are located inside `src/Array.h`, but we strongly recommend you to include the library header file `Cereal.h` instead.
+**Arrays** are located inside `src/Array.h`, but we strongly recommend you to include the library header file `Cereal.h` instead.
 
 To create an array, we just have to give it a name and an array, along with the item count:
 ```cpp
@@ -19,7 +19,7 @@ To read an array, we just have to call `Array::read(Buffer& buffer)`:
 Cereal::Array otherArray = new Cereal::Array; // Create an empty array
 otherArray->read(buffer);
 ```
-And now our array should contain the data. To retrieve the original array we can use two functions: the first one is `template<typename T> std::vector<T>& Array::getArray()`, which returns a vector with the original array. The other function is `template<typename T> T* getRawArray(T* mem)`. That last one copies the array data to a memory address we give to it, so it's better if we want to have a *pure* C++ array. Anyway, here's how to use both:
+And now our array should contain the data. To retrieve the original array we can use two functions: the first one is `template<typename T> std::vector<T>& Array::getArray()`, which returns a vector with the original array. The other function is `template<typename T> T* getRawArray(T* mem)`. That last one copies the array data to a memory address we give to it, so it's better if we want to have a *pure* C/C++ array. Anyway, here's how to use both:
 ```cpp
 std::vector<int> arrayData = otherArray->getArray<int>(); // Get the vector with the array data
 // ...
