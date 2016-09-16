@@ -3,7 +3,7 @@
 ## Resources
 - [[Introduction|Home#introduction]]
 - [[API Reference|Home#api-reference]]
-- [[Download and install|Home#download-and-install]]
+- [[Download and install|Setup guide]]
 - [[Supported environments|Home#supported-environments]]
 - [[Known issues|Home#known-issues]]
 - [[Contributing to Cereal|How to contribute to Cereal]]
@@ -22,21 +22,6 @@ Cereal is made up of small clases that work toghether. The classes you will find
 - [[Header|Headers]]: Headers are completely optional. Headers allow to store up to 255 databases in a single file or memory block, so if you need more than a single database, this is definitely a solution to that.
 - [[Buffer|Buffers]]: Buffers don't store data. Instead, they can be used as a temporary storage while serializing or deserializing data. Also they are able of reading or writing to files.
 - [[Reader/Writer|Reader and Writer]]: Those classes are used internally by the code. They allow to serialize and deserialize basic data types. You don't have to use them, but you definitely can.
-
-## Download and install
-To use the library, download this repository and add the header files inside `Cereal/Cereal` to your project. You should have the following items:
-- `Cereal.h`
-- `src/Array.h`
-- `src/Buffer.h`
-- `src/Database.h`
-- `src/Field.h`
-- `src/Header.h`
-- `src/Internal.h`
-- `src/Object.h`
-- `src/Reader.h`
-- `src/Writer.h`
-
-Once all those files are linked to your project, now you only have to include `Cereal.h` and start using it! All the clases are inside the namespace `Cereal`, so you might consider adding a `using namespace Cereal;` on the top of your code.
 
 ## Supported environments
 The library was entirely made in [Microsoft Visual Studio 2015 Community Edition](https://www.visualstudio.com/products/visual-studio-community-vs), but it should work in any other environment, as it only uses standard C++ code. If you have tested it in other environments, please edit this page.
