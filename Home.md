@@ -4,6 +4,7 @@
 - [[Introduction|Home#introduction]]
 - [[API Reference|Home#api-reference]]
 - [[Download and install|Setup guide]]
+- [[Using the library|Using-the-library]]
 - [[Supported environments|Home#supported-environments]]
 - [[Known issues|Home#known-issues]]
 - [[Contributing to Cereal|How to contribute to Cereal]]
