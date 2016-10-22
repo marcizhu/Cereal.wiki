@@ -129,5 +129,24 @@ If you want to dump the contents of a buffer you can use this:
 dump(buffer.getStart(), buffer.getSize()); // Dumps the whole buffer
 dump(buffer.getStart(), buffer.getOffset()); // Only dumps the modified content of the buffer
 ```
+
+## Database examples
+### Example 1 ([Cereal.db](https://github.com/marcizhu/Cereal/blob/master/wiki/cereal.db))
+#### HxD View
+![HxD View](https://github.com/marcizhu/Cereal/blob/master/wiki/cereal.JPG)
+
+### Example 2 ([secretmessage.db](https://github.com/marcizhu/Cereal/blob/master/wiki/secretmessage.db))
+#### HxD View
+![HxD View](https://github.com/marcizhu/Cereal/blob/master/wiki/secretmessage.JPG)
+
+### Example 3 ([level.db](https://github.com/marcizhu/Cereal/blob/master/wiki/level.db))
+#### HxD View
+![HxD View](https://github.com/marcizhu/Cereal/blob/master/wiki/level.JPG)
+
+### Example 4 ([test.db](https://github.com/marcizhu/Cereal/blob/master/wiki/test.db))
+#### HxD View
+![HxD View](https://github.com/marcizhu/Cereal/blob/master/wiki/test.JPG)
+
+
 ## Tools
 Coming soon.
