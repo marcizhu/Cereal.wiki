@@ -8,4 +8,4 @@ Using the library is actually pretty easy, all the tutorials can be actually fou
 - [[Object|Objects]]
 - [[Database|Databases]]
 - [[Header|Headers]]
-- [[Examples|Examples]] and [[Useful Snippets|Useful Snippets]]
+- [[Examples|Other-resources#examples]] and [[Useful Snippets|Useful Snippets]]
