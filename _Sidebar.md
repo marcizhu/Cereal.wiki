@@ -8,7 +8,6 @@
     - [[Using the library|Using the library]]
     - [[Examples|Other resources#examples]]
     - [[Useful snippets|Other resources#useful-snippets]]
-    - [[Downloading and installing|Home#download-and-install]]
     - [[Supported environments|Home#supported-environments]]
     - [[Known issues|Home#known-issues]]
 - [[Quick API reference|Home#api-reference]]
