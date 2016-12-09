@@ -1,4 +1,4 @@
-Arrays are used to store C++ arrays. The supported data types are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float` and `double`.  
+Arrays are used to store C++ arrays. The supported data types are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double` and `std::string`.  
 Arrays are really useful to store coordinates, vectors, vertices...
 
 ## Using arrays
