@@ -24,6 +24,23 @@ char deserializedData = myField->getValue<char>(); // We store the contents of t
 
 For more information about how to use fields with objects, check out [[objects|Objects]].
 
+## Other methods
+You might want to retrieve the field name. For such operation, just call `Field::getName()`:
+```cpp
+std::string fieldName = myField->getName();
+```
+If you want to know how many bytes your field is using, call `Field::getSize()`. It returns an unsigned int with the byte count for this particular field.  
+Finally, if you want to know what kind of data your field is storing, call `Field::getDataType()` like so:
+```cpp
+DataType type = myField->getDataType();
+
+if(type == DataType::DATA_INT)
+{
+    // Do something if the data contained is an int
+    // ...
+}
+```
+
 ## Sample code
 ```cpp
 #include <Cereal.h> // Include the library
@@ -74,6 +91,16 @@ Cereal.Field myField = new Cereal.Field(); // We create an empty field because w
 myField.read(ref buffer); // Now the field is full of data
 char deserializedData = myField.getChar(); // We store the contents of the field
 ```
+
+## Properties
+Because C# supports this cool feature, we took advantage of it. We removed some _getters_ and _setters_ and replaced them with properties:
+
+Property | Accessor | C++ getter | C++ setter
+:------- | :------: | :--------- | :--------:
+Name | `get` | `getName()` | -
+Size | `get` | `getSize()` | -
+DataType | `get` | `getDataType()` | -
+
 ## Sample code:
 ```cs
 namespace MyProgram
