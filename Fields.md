@@ -1,55 +1,30 @@
 Fields are the simplest serialized data object. It has a name, and stores a single data type. The valid data types are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double`, `std::string`  
 They are a good choice if you only need to store the contents of a single variable.
 
+1. [[Fields in C++|Fields#c]]
+2. [[Fields in C#|Fields#c-sharp]]
+
+# C++
 ## Using fields
 To use fields, you only need to include `Cereal.h`.  
 Now, type the following in your code:
-#### C++:
 ```cpp
 Cereal::Field* myField = new Cereal::Field("Field name", 'A');
 ```
-#### C Sharp:
-```cs
-Cereal.Field myField = new Cereal.Field("Field name", 'A');
-```
 That will create a field with the name `"Field name"` and will store the character `A`. Now, you can use the function `Field::write(Buffer& buffer)` to serialize its contents to a [[buffer|Buffers]]:
-#### C++:
 ```cpp
 myField->write(buffer); // Write the contents of a field to the buffer
 ```
-#### C Sharp:
-```cs
-myField.write(ref buffer); // Write the contents of a field to the buffer
-```
 Instead, if you need to deserialize the contents of a field, you will have to read a buffer containing a field, and then call `Field::getValue<dataType>()`:
-#### C++:
 ```cpp
 Cereal::Field* myField = new Cereal::Field; // We create an empty field because we will overwrite it anyway
 myField->read(buffer); // Now the field is full of data
 char deserializedData = myField->getValue<char>(); // We store the contents of the field
 ```
-#### C Sharp:
-In C#, you can't call `myField.getValue<dataType>()` because of the limitations of the language. Instead, you have to call a different function for each data type:
-
-Data Type | Function     | Data Type | Function
-:-------- | :----------- | :-------- | :-------
-bool      | `getBool()`  | int       | `getInt32()`
-char      | `getChar()`  | float     | `getFloat()`
-byte      | `getByte()`  | Int64     | `getInt64()`
-short     | `getShort()` | double    | `getDouble()`
-string    | `getString()`
-
-```cs
-Cereal.Field myField = new Cereal.Field(); // We create an empty field because we will overwrite it anyway
-myField.read(ref buffer); // Now the field is full of data
-char deserializedData = myField.getChar(); // We store the contents of the field
-```
-
 
 For more information about how to use fields with objects, check out [[objects|Objects]].
 
 ## Sample code
-#### C++:
 ```cpp
 #include <Cereal.h> // Include the library
 
@@ -74,7 +49,32 @@ int main()
     return 0;
 }
 ```
-#### C Sharp:
+# C Sharp
+### Using fields
+To use fields, you only have to add the following code:  
+```cs
+Cereal.Field myField = new Cereal.Field("Field name", 'A');
+```
+That will create a field with the name `"Field name"` and will store the character `A`. Now, you can use the function `Field::write(Buffer& buffer)` to serialize its contents to a [[buffer|Buffers]]:
+```cs
+myField.write(ref buffer); // Write the contents of a field to the buffer
+```
+Instead, if you need to deserialize the contents of a field, you will have to read a buffer containing a field, and then call a different function for each data type. Use the following table to find out the function you have to use:
+
+Data Type | Function     | Data Type | Function
+:-------- | :----------- | :-------- | :-------
+bool      | `getBool()`  | int       | `getInt32()`
+char      | `getChar()`  | float     | `getFloat()`
+byte      | `getByte()`  | Int64     | `getInt64()`
+short     | `getShort()` | double    | `getDouble()`
+string    | `getString()`
+
+```cs
+Cereal.Field myField = new Cereal.Field(); // We create an empty field because we will overwrite it anyway
+myField.read(ref buffer); // Now the field is full of data
+char deserializedData = myField.getChar(); // We store the contents of the field
+```
+## Sample code:
 ```cs
 namespace MyProgram
 {
