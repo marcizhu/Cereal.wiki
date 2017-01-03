@@ -32,7 +32,7 @@ Environment | Supported? | Notes
 Microsoft Visual Studio 2015 Community Edition | Yes | -
 
 ## Supported languages
-The library was originally made for C++, but we both needed to serialize some data in C#, and we needed that data to be compatible with the C++ version of Cereal, so we ported the library to C#. Right now, it works on both C++ and C# without any problems, but the C# version still needs massive improvements.
+The library was originally made for C++, but we both needed to serialize some data in C#, and we needed that data to be compatible with the C++ version of Cereal, so we ported the library to C#. Right now, it works on both C++ and C# without any problems, but the C# version still needs some improvements.
 
 We recommend you to wait until the next official release before you start using Cereal-C#, but you can use it now if you really need/want to. Just be careful and please, report all issues you find in this port.
 
