@@ -82,9 +82,9 @@ Data Type | Function     | Data Type | Function
 :-------- | :----------- | :-------- | :-------
 bool      | `getBool()`  | int       | `getInt32()`
 char      | `getChar()`  | float     | `getFloat()`
-byte      | `getByte()`  | Int64     | `getInt64()`
-short     | `getShort()` | double    | `getDouble()`
-string    | `getString()`
+byte      | `getByte()`  | long      | `getInt64()`
+short     | `getShort()` | Int64     | `getInt64()`
+string    | `getString()`| double    | `getDouble()`
 
 ```cs
 Cereal.Field myField = new Cereal.Field(); // We create an empty field because we will overwrite it anyway
@@ -97,7 +97,7 @@ Because C# supports this cool feature, we took advantage of it. We removed some 
 
 Property | Accessor | C++ getter | C++ setter
 :------- | :------: | :--------- | :--------:
-Name | `get` | `getName()` | -
+Name | `get; set` | `getName()` | -
 Size | `get` | `getSize()` | -
 DataType | `get` | `getDataType()` | -
 
