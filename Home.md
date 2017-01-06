@@ -37,8 +37,4 @@ The library was originally made for C++, but we both needed to serialize some da
 We recommend you to wait until the next official release before you start using Cereal-C#, but you can use it now if you really need/want to. Just be careful and please, report all issues you find in this port.
 
 ## Known issues
-If you discover a bug, please open an issue [here](https://github.com/marcizhu/Cereal/issues) and we will fix it as soon as possible.
-
-ID | Title | Description 
-:-:| :---: | :---
-[#3](https://github.com/marcizhu/Cereal/issues/3) | Doubles don't work in Cereal-CSharp | Right now, reading float fields makes the library crash in the C# port of the lib
+As far as we know, there aren't any issues with the library. If you discover a bug, please open an issue [here](https://github.com/marcizhu/Cereal/issues) and we will fix it as soon as possible.
