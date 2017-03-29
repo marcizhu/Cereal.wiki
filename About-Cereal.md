@@ -22,7 +22,8 @@ We recommend you to wait until the next release before using the C# version. If 
 - **NOTE: This update is backwards-compatible: This version can be used to read serialized files with older versions, but previous versions may crash when reading files that have** `std::string` **arrays.**
 
 ## Links
-- [Main GitHub Repository](https://github.com/marcizhu/Cereal)
+- [C++ GitHub Repository](https://github.com/marcizhu/Cereal)
+- [C# GitHub Repository](https://github.com/marcizhu/Cereal-CSharp)
 - [Trello board (TODO List)](https://trello.com/b/pLDSwoEG/cereal)
 - [Cereal wiki](https://github.com/marcizhu/Cereal/wiki)
 - [raresica1234's GitHub profile](https://github.com/raresica1234)
