@@ -33,7 +33,7 @@ Again, [[objects|Objects]] start with a byte that identifies them as an object (
 
 ## Databases
 [[Databases|Databases]] start with a `short` (two bytes) describing the version. The current version is 1.0, so it is represented as `0x0100`.  
-Next, we can see the string containing the name of the database, followed by four bytes with the size of the database.  Here's why a database **cannot be larger that four gigabytes**, because the four bytes can only represent up to 4 Gb.  
+Next, we can see the string containing the name of the database, followed by four bytes with the size of the database.  Here's why a database **cannot be larger than four gigabytes**, because the four bytes can only represent up to 4 Gb.  
 Finally, we can see the object count as a `short` and all the objects as described above.
 
 ## Headers
