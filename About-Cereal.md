@@ -15,7 +15,7 @@ We recommend you to wait until the next release before using the C# version. If 
 - Added [Objects](https://github.com/marcizhu/Cereal/wiki/Objects): An object is a bit more advanced. It has a name, and can store up to 65536 fields plus 65536 arrays.
 - Added [Database](https://github.com/marcizhu/Cereal/wiki/Databases): A database is a collection of objects. It can store up to 65536 objects, but keep in mind that the **maximum size of a database is 4 gigabytes**, and [[here's why|Technical-Docs#databases]].
 - Added [Headers](https://github.com/marcizhu/Cereal/wiki/Headers): Headers are completely optional. Headers allow to store up to 255 databases in a single file or memory block, so if you need more than a single database, this is definitely a solution to that.
-- Added [Buffers](https://github.com/marcizhu/Cereal/wiki/Buffers): Buffers don't store data. Instead, they can be used as a temporary storage while serializing or deserializing data. Also they are able of reading or writing to files.
+- Added [Buffers](https://github.com/marcizhu/Cereal/wiki/Buffers): Buffers don't store data. Instead, they can be used as a temporary storage while serializing or deserializing data. Also they can read or write to files.
 
 ### [Version 1.1.0](https://github.com/marcizhu/Cereal/releases/tag/1.1.0) (09/12/2016)
 - Added `std::string` Arrays.
