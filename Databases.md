@@ -17,7 +17,7 @@ myObject->addField(new Cereal::Field("Field name", 42)); // Add a field to the o
 
 myDatabase->addObject(myObject); // Add 'myObject' to the database
 ```
-Once our database is filled with our objects, we can then write it into a [[buffer|Buffers]:
+Once our database is filled with our objects, we can then write it into a [[buffer|Buffers]]:
 ```cpp
 myDatabase->write(buffer);
 ```
