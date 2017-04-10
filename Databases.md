@@ -8,7 +8,7 @@ We can easily create a database like so:
 ```cpp
 Cereal::Database* myDatabase = new Cereal::Database("Database name");
 ```
-And that's all, we've just created a database with the name `Database name`!
+And that's it, we've just created a database with the name `Database name`!
 
 Now it's time to add [[objects|Objects]] to our database:
 ```cpp
