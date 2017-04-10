@@ -33,7 +33,7 @@ int main()
     Cereal::Header* header = new Cereal::Header; // We create our header
     
     // Adding databases to a header
-    header->add(db);
+    header->addDatabase(db);
 
     // Writing the header to a buffer
     header->write(buffer);
