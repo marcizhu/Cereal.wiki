@@ -12,12 +12,12 @@ Cereal::Array* myArray = new Array("Array name", myArrayData, 4); // Create an a
 That will create an array with the name `Array name` and will contain `{ 1, 2, 3, 4 }`.  
 Next, we can write everything into a [[buffer|Buffers]]:
 ```cpp
-myArray->write(buffer) //
+myArray->write(buffer) // Write 'myArray' to the buffer 'buffer'
 ```
 To read an array, we just have to call `Array::read(Buffer& buffer)`:
 ```cpp
 Cereal::Array otherArray = new Cereal::Array; // Create an empty array
-otherArray->read(buffer);
+otherArray->read(buffer); // Read the array data from the buffer
 ```
 And now our array should contain the data. To retrieve the original array we can use two functions: the first one is `template<typename T> std::vector<T>& Array::getArray()`, which returns a vector with the original array. The other function is `template<typename T> T* getRawArray(T* mem)`. That last one copies the array data to a memory address we give to it, so it's better if we want to have a *pure* C/C++ array. Anyway, here's how to use both:
 ```cpp
