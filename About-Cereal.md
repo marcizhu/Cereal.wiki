@@ -23,21 +23,21 @@ We recommend you to wait until the next release before using the C# version. If 
 
 ### [Version 1.2.0](https://github.com/marcizhu/Cereal/releases/tag/1.2.0) (02/07/2016)
 - Created C# port (available [here](https://www.github.com/marcizhu/Cereal-CSharp))
-- Fixed reading and writing for floats and doubles on Buffer.h (commit 27f0d5f)
-- Fixed maximum array item count (commit 56aa34b)
-- Fixed maximum database size (commit 56aa34b)
-- Fixed compilation warnings (commits 4047b1a and fa36bf4)
-- Fixed minor bugs on class Buffer (commit 4047b1a)
-- Replaced most `assert` with standard C++ exceptions (commit e774195)
-- Removed Windows-only functions (commit 8c221ef)
-- Added unit testing framework (several commits)
-- Added more than 4.000 tests to Sandbox (several commits)
-- Added databases version 2.0. More details on that later. (commit 8610467)
-- Added GCC (and Linux) support (commit c3a8875)
-- Added x64 support (commit fabffb4)
-- Improved array writing speed (commit edd9dab)
-- Improved string array reading speed (commit c5557a2)
-- Improved database writing speed (commit 2198fe5)
+- Fixed reading and writing for floats and doubles on Buffer.h
+- Fixed maximum array item count
+- Fixed maximum database size
+- Fixed compilation warnings
+- Fixed minor bugs on class Buffer
+- Replaced most `assert` with standard C++ exceptions
+- Removed Windows-only functions
+- Added unit testing framework
+- Added more than 4.000 tests to Sandbox
+- Added databases version 2.0. More details on that later.
+- Added GCC (and Linux) support
+- Added x64 support
+- Improved array writing speed
+- Improved string array reading speed
+- Improved database writing speed
 - **IMPORTANT:** This update fixes several bugs, as well as adding new features and better performance. We recommend updating to this version as soon as possible.
 - **NOTE: This update is fully backwards-compatible.**
 
