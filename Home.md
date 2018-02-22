@@ -25,7 +25,7 @@ Cereal is made up of small classes that work together. The classes you will find
 - [[Reader/Writer|Reader and Writer]]: Those classes are used internally by the code. They allow to serialize and deserialize basic data types. You don't have to use them, but you definitely can.
 
 ## Supported environments
-The library was entirely made in [Microsoft Visual Studio 2015 Community Edition](https://www.visualstudio.com/products/visual-studio-community-vs), but it should work in any other environment, as it only uses standard C++ and C# code. If you have tested it in other environments, please edit this page.
+The library was entirely made in [Microsoft Visual Studio 2015 Community Edition](https://www.visualstudio.com/products/visual-studio-community-vs), but it should work in any other environment, as it only uses standard C++ code. If you have tested it in other environments, please edit this page.
 
 Environment | Supported? | Notes
 :---        |    :---:   | :---:
