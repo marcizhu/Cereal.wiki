@@ -1,4 +1,4 @@
-Headers are completely optional, but are a good solution if you need to store more than one [[database|Databases]] per file.
+Headers are completely optional, but they are a good solution if you need to store more than one [[database|Databases]] in a single file.
 
 Headers don't have a name, they just store the databases (up to 255 of them).
 
