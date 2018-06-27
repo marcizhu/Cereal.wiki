@@ -62,7 +62,7 @@ int main()
 
     // Getting a field and an array from an object
     Cereal::Field* field = otherObject->getField("Test field"); // Get the field
-    // Cereal::Field* array = otherObject->getArray("Array name"); // There aren't arrays in our object
+    // Cereal::Field* array = otherObject->getArray("Array name"); // There are no arrays in our object
 
     // Free dynamic memory
     delete myDatabase; // Databases will automatically delete all the objects, fields and arrays they contain
