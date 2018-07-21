@@ -2,6 +2,7 @@
 
 ## Resources
 - [[Introduction|Home#introduction]]
+- [[Key features|Home#key-features]]
 - [[API Reference|Home#api-reference]]
 - [[Download and install|Setup guide]]
 - [[Using the library|Using-the-library]]
@@ -14,6 +15,16 @@
 **Cereal** allows you to read and write serialized data from  both memory and files, so you can use it to store anything your program needs into a single file.  
 The main purpose of this library was to be used in games to store player data and make multiplayer support much easier, but it can be used for any purpose.
 
+## Key features
+- No external dependencies
+- Cross-platform: works on Linux, Windows and MacOS
+- Lightweight
+- Uses only standard C++11 code
+- Has a C# port
+- Header-only library: it doesn't need any .c/.cpp files! Just one include file
+- Easy to use
+- Up to 256 databases in a single file
+
 ## API Reference
 Cereal is made up of small classes that work together. The classes you will find inside the library are the following:
 - [[Field|Fields]]: A field is the simplest serialized data object. It has a name, and stores a single data type. The valid data types are: `bool`, `char`, `byte`, `short`, `int`, `long long`, `float`, `double` and `std::string`
@@ -25,13 +36,14 @@ Cereal is made up of small classes that work together. The classes you will find
 - [[Reader/Writer|Reader and Writer]]: Those classes are used internally by the code. They allow to serialize and deserialize basic data types. You don't have to use them, but you definitely can.
 
 ## Supported environments
-The library was entirely made in [Microsoft Visual Studio 2015 Community Edition](https://www.visualstudio.com/products/visual-studio-community-vs), but it should work in any other environment, as it only uses standard C++ code. If you have tested it in other environments, please edit this page.
+The library is fully cross-platform, and it works perfectly in any environment such as Linux, Windows or Macintosh, as it only uses standard C++ code and has no external dependencies. If you have tested it in other environments, please edit this page.
 
-Environment | Supported? | Notes
-:---        |    :---:   | :---:
-Microsoft Visual Studio 2015 Community Edition | Yes | -
-Microsoft Visual Studio 2017 Community Edition | Yes | -
-GCC (G++) 5.4.0 (20160609) | Yes | -
+Operating System | Environment | Supported? | Notes
+:--- | :---        |    :---:   | :---:
+Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2015 Community Edition | Yes | -
+Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2017 Community Edition | Yes | -
+Linux Debian/Ubuntu | GCC (G++) 5.4.0 (20160609) | Yes | -
+MacOS High Sierra | Apple LLVM version 9.1.0 (clang-902.0.39.2) | Yes | -
 
 ## Known issues
 As far as we know, there aren't any issues with the library. If you discover a bug, please open an issue [here](https://github.com/marcizhu/Cereal/issues) and we will fix it as soon as possible.
