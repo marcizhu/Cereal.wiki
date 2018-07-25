@@ -42,7 +42,7 @@ Operating System | Environment | Supported? | Notes
 :--- | :---        |    :---:   | :---:
 Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2015 Community Edition | Yes | -
 Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2017 Community Edition | Yes | -
-Linux Debian/Ubuntu | GCC (G++) 5.4.0 (20160609) | Yes | -
+Linux Debian/Mint/Ubuntu | GCC (G++) 5.4.0 (20160609) | Yes | -
 MacOS High Sierra | Apple LLVM version 9.1.0 (clang-902.0.39.2) | Yes | -
 
 ## Known issues
