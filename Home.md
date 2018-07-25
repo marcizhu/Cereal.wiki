@@ -48,4 +48,4 @@ MacOS High Sierra | Apple LLVM version 9.1.0 (clang-902.0.39.2) | ![Yes][green t
 ## Known issues
 As far as we know, there aren't any issues with the library. If you discover a bug, please open an issue [here](https://github.com/marcizhu/Cereal/issues) and we will fix it as soon as possible.
 
-[green tick]: https://www.missionaryletters.com/wp-content/uploads/2015/06/32px-Green_tick.svg_.png
+[green tick]: https://g2gcommunities.org/wp-content/uploads/2014/10/addCheck.png
