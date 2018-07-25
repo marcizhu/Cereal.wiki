@@ -32,7 +32,7 @@ We recommend you to wait until the next release before using the C# version. If 
 - Removed Windows-only functions
 - Added unit testing framework
 - Added more than 4.000 tests to Sandbox
-- Added databases version 2.0. More details on that [[here|Databases]].
+- Added databases version 2.0. More details on that [[here|Databases#version-20]].
 - Added GCC (and Linux/Mac) support
 - Added x64 support
 - Improved array writing speed
