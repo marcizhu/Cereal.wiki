@@ -1,6 +1,6 @@
 Cereal is a header-only serialization library written in C++ and C# by [raresica1234](https://github.com/raresica1234) and [marcizhu](https://github.com/marcizhu) based on [TheCherno](https://github.com/TheCherno)'s [serialization library](https://github.com/TheCherno/JavaSerialization) for Java.
 
-The library was done in less than one week, and it was really simple to make because raresica1234 had tried to make a serialization library before. marcizhu had also tried to make one to serialize game data into files, but both failed. After some weeks, we decided to team up and port TheCherno's idea to C++ with a few improvements. For example, the original library only allowed a database per file, which is okay, but we thought that you may need more than one, so after a bit of thinking we made [[Headers|Headers]].
+The library was done in less than a week, and it was really simple to make because raresica1234 had tried to make a serialization library before. marcizhu had also tried to make one to serialize game data into files, but both failed. After some weeks, we decided to team up and port TheCherno's idea to C++ with a few improvements. For example, the original library only allowed a database per file, which is okay, but we thought that you may need more than one, so after a bit of thinking we made [[Headers|Headers]].
 
 This library was originally made for C++, but we needed to serialize data from C#, and we also needed that data to be compatible with the C++ version of Cereal, so we decided to port Cereal to C# too.  
 Right now both versions are supported, and there are no bugs in any version, although the C# version still needs some testing.
@@ -18,22 +18,22 @@ We recommend you to wait until the next release before using the C# version. If 
 - Added [Buffers](https://github.com/marcizhu/Cereal/wiki/Buffers): Buffers don't store data. Instead, they can be used as a temporary storage while serializing or deserializing data. Also they can read or write to files.
 
 ### [Version 1.1.0](https://github.com/marcizhu/Cereal/releases/tag/1.1.0) (09/12/2016)
-- Added `std::string` Arrays.
+- Added `std::string` arrays.
 - **NOTE: This update is backwards-compatible: This version can be used to read serialized files with older versions, but previous versions may crash when reading files that have** `std::string` **arrays.**
 
 ### [Version 1.2.0](https://github.com/marcizhu/Cereal/releases/tag/1.2.0) (02/07/2016)
 - Created C# port (available [here](https://www.github.com/marcizhu/Cereal-CSharp))
-- Fixed reading and writing for floats and doubles on Buffer.h
+- Fixed reading and writing for floats and doubles in Buffer.h
 - Fixed maximum array item count
 - Fixed maximum database size
 - Fixed compilation warnings
-- Fixed minor bugs on class Buffer
+- Fixed minor bugs in class Buffer
 - Replaced most `assert` with standard C++ exceptions
 - Removed Windows-only functions
 - Added unit testing framework
 - Added more than 4.000 tests to Sandbox
-- Added databases version 2.0. More details on that later.
-- Added GCC (and Linux) support
+- Added databases version 2.0. More details on that [[here|Databases]].
+- Added GCC (and Linux/Mac) support
 - Added x64 support
 - Improved array writing speed
 - Improved string array reading speed
