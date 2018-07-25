@@ -35,7 +35,7 @@ Cereal is made up of small classes that work together. The classes you will find
 - [[Reader/Writer|Reader and Writer]]: Those classes are used internally by the code. They allow to serialize and deserialize basic data types. You don't have to use them, but you definitely can.
 
 ## Supported environments
-The library is fully cross-platform, and it works perfectly in any environment such as Linux, Windows or Macintosh, as it only uses standard C++ code and has no external dependencies. If you have tested it in other environments, please edit this page.
+The library is fully cross-platform, and it works perfectly in any environment such as Linux, Windows or Macintosh, as it only uses standard C++11 code and has no external dependencies. If you have tested it in other environments, please edit this page.
 
 Operating System | Environment | Supported? | Notes
 :--- | :---        |    :---:   | :---:
