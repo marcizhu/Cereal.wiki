@@ -31,6 +31,27 @@ Cereal::Object* object = otherDatabase->getObject("Object name"); // Get the obj
 Once a database is read, it will automatically re-create the objects it contained originally, with its fields and its arrays. Isn't it magical?  
 If an object is not found inside the database, `Database::getObject()` will return `nullptr`
 
+## Database versions
+### Version 1.0
+
+This is the initial version, and only encodes the data without any security measures. It can be selected using the class constructor:
+```cpp
+Cereal::Database* myDatabase = new Cereal::Database("Database name", Cereal::Version::VERSION_1_0);
+```
+
+Note that this version is considered deprecated and the new 2.0 version should be used, but it is still available for backwards-compatibility with older versions of Cereal.
+
+### Version 2.0
+
+This is the newer (and default) version for databases. You can force this version by including the version number in the database constructor:
+```cpp
+Cereal::Database* myDatabase = new Cereal::Database("Database name", Cereal::Version::VERSION_2_0);
+```
+
+This version has exactly the same features and capabilities of the version 1.0, but it adds a checksum to check for file corruptions. Each database has one, so that if a file contains multiple databases and the file gets corrupted, it is possible to check which databases are damaged and which are intact.
+
+Note that using `VERSION_LATEST` instead of `VERSION_2_0` or not specifying a version will use this version by default.
+
 ## Sample code
 ```cpp
 #include <Cereal.h> // Include the library
