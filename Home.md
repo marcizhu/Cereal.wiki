@@ -40,10 +40,12 @@ The library is fully cross-platform, and it works perfectly in any environment s
 
 Operating System | Environment | Supported? | Notes
 :--- | :---        |    :---:   | :---:
-Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2015 Community Edition | Yes | -
-Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2017 Community Edition | Yes | -
-Linux Debian/Mint/Ubuntu | GCC (G++) 5.4.0 (20160609) | Yes | -
-MacOS High Sierra | Apple LLVM version 9.1.0 (clang-902.0.39.2) | Yes | -
+Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2015 Community Edition | ![Yes][green tick] | -
+Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2017 Community Edition | ![Yes][green tick] | -
+Linux Debian/Mint/Ubuntu | GCC (G++) 5.4.0 (20160609) | ![Yes][green tick] | -
+MacOS High Sierra | Apple LLVM version 9.1.0 (clang-902.0.39.2) | ![Yes][green tick] | -
 
 ## Known issues
 As far as we know, there aren't any issues with the library. If you discover a bug, please open an issue [here](https://github.com/marcizhu/Cereal/issues) and we will fix it as soon as possible.
+
+[green tick]: https://www.missionaryletters.com/wp-content/uploads/2015/06/32px-Green_tick.svg_.png
