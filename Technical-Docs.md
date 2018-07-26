@@ -32,7 +32,8 @@ Use `sizeof(data type) * count` to figure out the amount of bytes an array uses.
 Again, [[objects|Objects]] start with a byte that identifies them as an object (value `0x0B`). Next, we find an string representing the name of the object, followed by a `short` with the field count of the object. After the field count we can find the fields, one after the other, containing what has been described above. Finally, we find another `short` (the array count) and the arrays.
 
 ## Databases
-[[Databases|Databases]] start with a `short` (two bytes) describing the version. The current version is 1.0, so it is represented as `0x0100`.  
+[[Databases|Databases]] start with a `short` (two bytes) describing the version. Currently, there are two versions for databases: 1.0 and 2.0, and they are represented as `0x0100` and `0x0200` respectively.
+
 Next, we can see the string containing the name of the database, followed by four bytes with the size of the database.  Here's why a database **cannot be larger than four gigabytes**, because the four bytes can only represent up to 4 Gb.  
 Finally, we can see the object count as a `short` and all the objects as described above.
 
