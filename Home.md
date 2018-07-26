@@ -38,7 +38,7 @@ Cereal is made up of small classes that work together. The classes you will find
 The library is fully cross-platform, and it works perfectly in any environment such as Linux, Windows or Macintosh, as it only uses standard C++11 code and has no external dependencies. If you have tested it in other environments, please edit this page.
 
 Operating System | Environment | Supported? | Notes
-:--- | :---        |    :---:   | :---:
+:---             | :---        |    :---:   | :---:
 Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2015 Community Edition | ![Yes][green tick] | -
 Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2017 Community Edition | ![Yes][green tick] | -
 Linux Debian/Mint/Ubuntu | GCC (G++) 5.4.0 (20160609) | ![Yes][green tick] | -
