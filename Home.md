@@ -37,14 +37,18 @@ Cereal is made up of small classes that work together. The classes you will find
 ## Supported environments
 The library is fully cross-platform, and it works perfectly in any environment such as Linux, Windows or Macintosh, as it only uses standard C++11 code and has no external dependencies. If you have tested it in other environments, please edit this page.
 
-Operating System | Environment | Supported? | Notes
-:---             | :---        |    :---:   | :---:
-Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2015 Community Edition | ![Yes][green tick] | -
-Windows 7/Vista/8/8.1/10 | Microsoft Visual Studio 2017 Community Edition | ![Yes][green tick] | -
-Linux Debian/Mint/Ubuntu | GCC (G++) 5.4.0 (20160609) | ![Yes][green tick] | -
-MacOS High Sierra | Apple LLVM version 9.1.0 (clang-902.0.39.2) | ![Yes][green tick] | -
+Operating System      | Environment                                    | Supported?   | Notes
+ :---:                | :---                                           | :---:        | :---:
+![Windows][windows]   | Microsoft Visual Studio 2015 Community Edition | ![Yes][tick] | -
+![Windows][windows]   | Microsoft Visual Studio 2017 Community Edition | ![Yes][tick] | -
+![Linux][linux]       | GCC (G++) 5.4.0 (20160609)                     | ![Yes][tick] | -
+![MacOS][mac]         | Apple LLVM version 9.1.0 (clang-902.0.39.2)    | ![Yes][tick] | -
 
 ## Known issues
 As far as we know, there aren't any issues with the library. If you discover a bug, please open an issue [here](https://github.com/marcizhu/Cereal/issues) and we will fix it as soon as possible.
 
-[green tick]: https://g2gcommunities.org/wp-content/uploads/2014/10/addCheck.png "Fully supported"
+[tick]: https://g2gcommunities.org/wp-content/uploads/2014/10/addCheck.png "Fully supported"
+[windows]: https://www.iconfinder.com/icons/317717/download/png/24 "Windows Vista/7/8/8.1/10"
+[linux]: https://www.iconfinder.com/icons/2993682/download/png/24 "Linux Debian/Ubuntu/Mint"
+[mac]: https://www.iconfinder.com/icons/245978/download/png/24 "MacOS High Sierra"
+[raspbian]: https://www.iconfinder.com/icons/3069712/download/png/24 "Raspbian Stretch"
