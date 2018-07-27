@@ -21,7 +21,7 @@ We recommend you to wait until the next release before using the C# version. If 
 - Added `std::string` arrays.
 - **NOTE: This update is backwards-compatible: This version can be used to read serialized files with older versions, but previous versions may crash when reading files that have** `std::string` **arrays.**
 
-### [Version 1.2.0](https://github.com/marcizhu/Cereal/releases/tag/1.2.0) (02/07/2016)
+### [Version 1.2.0](https://github.com/marcizhu/Cereal/releases/tag/1.2.0) (02/07/2017)
 - Created C# port (available [here](https://www.github.com/marcizhu/Cereal-CSharp))
 - Fixed reading and writing for floats and doubles in Buffer.h
 - Fixed maximum array item count
@@ -40,6 +40,14 @@ We recommend you to wait until the next release before using the C# version. If 
 - Improved database writing speed
 - **IMPORTANT:** This update fixes several bugs, as well as adding new features and better performance. We recommend updating to this version as soon as possible.
 - **NOTE: This update is fully backwards-compatible.**
+
+### InDev (Temporary version: 1.2.1) [![CircleCI](https://circleci.com/gh/marcizhu/Cereal/tree/master.svg?style=svg "Current status")](https://circleci.com/gh/marcizhu/Cereal/tree/master)
+**NOTE: This version is still in development and it is NOT considered stable. You can use this, but it might contain a few bugs, and some features may be removed at any time.**
+
+- Fixed CRC32 calculation error
+- Fixed template specialization on Linux
+- Added randomization to tests
+- Fixed minor bug in Buffer.h
 
 ## Links
 - [C++ GitHub Repository](https://github.com/marcizhu/Cereal)
