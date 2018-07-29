@@ -39,10 +39,10 @@ The library is fully cross-platform, and it works perfectly in any environment s
 
 Operating System      | Environment                                    | Supported?   | Notes
  :---:                | :---                                           | :---:        | :---:
-<img src="https://www.iconfinder.com/icons/317717/download/svg/256" width="24">  | Microsoft Visual Studio 2015 Community Edition | ![Yes][tick] | -
-<img src="https://www.iconfinder.com/icons/317717/download/svg/256" width="24">  | Microsoft Visual Studio 2017 Community Edition | ![Yes][tick] | -
-<img src="https://www.iconfinder.com/icons/2993682/download/svg/256" width="24"> | GCC (G++) 5.4.0 (20160609)                     | ![Yes][tick] | -
-<img src="https://www.iconfinder.com/icons/245978/download/svg/256" width="18">  | Apple LLVM version 9.1.0 (clang-902.0.39.2)    | ![Yes][tick] | -
+<img src="https://www.iconfinder.com/icons/317717/download/svg/256" width="24" title="Windows Vista/7/8/8.1/10">  | Microsoft Visual Studio 2015 Community Edition | ![Yes][tick] | -
+<img src="https://www.iconfinder.com/icons/317717/download/svg/256" width="24" title="Windows Vista/7/8/8.1/10">  | Microsoft Visual Studio 2017 Community Edition | ![Yes][tick] | -
+<img src="https://www.iconfinder.com/icons/2993682/download/svg/256" width="24" title="Linux Mint/Debian/Ubuntu"> | GCC (G++) 5.4.0 (20160609)                     | ![Yes][tick] | -
+<img src="https://www.iconfinder.com/icons/245978/download/svg/256" width="18" title="MacOS High Sierra">  | Apple LLVM version 9.1.0 (clang-902.0.39.2)    | ![Yes][tick] | -
 
 
 ## Known issues
