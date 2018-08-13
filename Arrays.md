@@ -7,7 +7,7 @@ Arrays are really useful to store coordinates, vectors, vertices...
 To create an array, we just have to give it a name and an array, along with the item count:
 ```cpp
 int* myArrayData[] = { 1, 2, 3, 4 }; // Data to be stored by the array
-Cereal::Array* myArray = new Array("Array name", myArrayData, 4); // Create an array with the data 'myArrayData'
+Cereal::Array* myArray = new Cereal::Array("Array name", myArrayData, 4); // Create an array with the data 'myArrayData'
 ```
 That will create an array with the name `Array name` and will contain `{ 1, 2, 3, 4 }`.  
 Next, we can write everything into a [[buffer|Buffers]]:
