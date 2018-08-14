@@ -22,6 +22,8 @@ Once our object has all the fields and all the arrays we need inside it, we can 
 Cereal::Buffer buffer(1024); // We create a buffer of 1 kilobyte
 myObject->write(buffer);
 ```
+A call to `Object::write(Buffer& buffer)` will return `true` if the data contained by the object was successfully serialized. If not, it will return `false`. Normally this means the buffer is too small to store this object (and the fields and arrays it contains). Always make sure that `myObject->getSize() < buffer.getFreeSpace()`
+
 Finally, we can deserialize our object and get its fields and arrays like so:
 ```cpp
 Cereal::Object* obj = new Cereal::Object; // We create an empty object
