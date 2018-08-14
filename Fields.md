@@ -11,6 +11,8 @@ That will create a field with the name `"Field name"` and will store the charact
 ```cpp
 myField->write(buffer); // Write the contents of a field to the buffer
 ```
+If the writing process fails, the function `write` will return `false`. Else, it will return `true`. Normally, if the writing process has failed, it means the buffer is too small to store this field.
+
 Instead, if you need to deserialize the contents of a field, you will have to read a buffer containing a field, and then call `Field::getValue<dataType>()`:
 ```cpp
 Cereal::Field* myField = new Cereal::Field; // We create an empty field because we will overwrite it anyway
