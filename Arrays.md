@@ -14,7 +14,7 @@ Next, we can write everything into a [[buffer|Buffers]]:
 ```cpp
 myArray->write(buffer) // Write 'myArray' to the buffer 'buffer'
 ```
-`write` will return `true` if the array was successfully serialized, and `false` otherwise. Normally, if the function fails is because the buffer is too small to store that array.
+`Array::write()` will return `true` if the array was successfully serialized, and `false` otherwise. Normally, if the function fails is because the buffer is too small to store that array.
 
 To read an array, we just have to call `Array::read(Buffer& buffer)`:
 ```cpp
