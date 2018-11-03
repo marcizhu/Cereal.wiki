@@ -41,13 +41,14 @@ We recommend you to wait until the next release before using the C# version. If 
 - **IMPORTANT:** This update fixes several bugs, as well as adding new features and better performance. We recommend updating to this version as soon as possible.
 - **NOTE: This update is fully backwards-compatible.**
 
-### InDev (Temporary version: 1.2.1) [![CircleCI](https://circleci.com/gh/marcizhu/Cereal/tree/master.svg?style=svg "Current status")](https://circleci.com/gh/marcizhu/Cereal/tree/master)
-**NOTE: This version is still in development and it is NOT considered stable. You can use this, but it might contain a few bugs, and some features may be removed at any time.**
+### InDev (Temporary version: 1.2.2) [![CircleCI](https://circleci.com/gh/marcizhu/Cereal/tree/master.svg?style=svg "Current status")](https://circleci.com/gh/marcizhu/Cereal/tree/master)
+**NOTE: This version is still in development and it is NOT considered stable. You can use this, but it might contain a few bugs, and features may be removed at any time.**
 
 - Fixed CRC32 calculation error
 - Fixed template specialization on Linux
 - Added randomization to tests
 - Fixed minor bug in Buffer.h
+- Changed `std::string` with `const std::string&` to avoid unnecessary copying
 
 ## Links
 - [C++ GitHub Repository](https://github.com/marcizhu/Cereal)
