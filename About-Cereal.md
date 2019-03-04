@@ -41,14 +41,21 @@ We recommend you to wait until the next release before using the C# version. If 
 - **IMPORTANT:** This update fixes several bugs, as well as adding new features and better performance. We recommend updating to this version as soon as possible.
 - **NOTE: This update is fully backwards-compatible.**
 
-### InDev (Temporary version: 1.2.2) [![CircleCI](https://circleci.com/gh/marcizhu/Cereal/tree/master.svg?style=svg "Current status")](https://circleci.com/gh/marcizhu/Cereal/tree/master)
-**NOTE: This version is still in development and it is NOT considered stable. You can use this, but it might contain a few bugs, and features may be removed at any time.**
-
-- Fixed CRC32 calculation error
-- Fixed template specialization on Linux
-- Added randomization to tests
+### [Version 1.2.1](https://github.com/marcizhu/Cereal/releases/tag/v1.2.1) (02/02/2019)
+- Fixed template specialization on Linux (Thanks, @raresica1234!)
 - Fixed minor bug in Buffer.h
-- Changed `std::string` with `const std::string&` to avoid unnecessary copying
+- Fixed CRC32 calculation error. Now the CRC checksum is compatible with the C# port of the library
+- Fixed `int64` and `double` deserialization bug in Buffer.h
+- Added randomization to tests
+- Added CircleCI for continuous integration & automatic unit testing
+- Replaced sandbox program with individual tests for each section of the library
+- Added Google Test for unit testing purposes
+- Fixed 'tautological compare' warning. Now the library will check for overflows properly
+- Fixed vector data reallocation in Array::getArray()
+- Changed `std::string` with `const std::string&` when possible to avoid unnecessary string copying
+- Added functions to copy arbitrary data from buffers
+- Deleted copy constructors for all classes to prevent double memory deletion bugs
+- Added functions to delete Fields and Arrays from Objects, Objects from Databases, and Databases from Headers
 
 ## Links
 - [C++ GitHub Repository](https://github.com/marcizhu/Cereal)
